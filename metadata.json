@@ -1,0 +1,6 @@
+{
+  "name": "LuxeHaven Real Estate",
+  "description": "Premier luxury real estate showcase and client listing portal with high-definition imagery, advanced search filters, interactive mapping, virtual walkthroughs, and presentation tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
